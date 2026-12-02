@@ -1,0 +1,206 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Payroll — Employee &amp; HR Management System</title>
+<link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+<div class="app-shell">
+
+  <aside class="sidebar">
+    <div class="sidebar__brand">
+      <div class="sidebar__brand-mark">HR</div>
+      <div class="sidebar__brand-text">
+        <strong>Nimbus HR</strong>
+        <span>Employee &amp; HR Suite</span>
+      </div>
+    </div>
+    <nav class="sidebar__nav">
+      <p class="sidebar__section-label">Overview</p>
+      <a class="sidebar__link" href="index.html"><span class="sidebar__icon">&#9679;</span><span class="sidebar__label">Dashboard</span></a>
+      <p class="sidebar__section-label">Workforce</p>
+      <a class="sidebar__link" href="employees.html"><span class="sidebar__icon">&#128101;</span><span class="sidebar__label">Employees</span></a>
+      <a class="sidebar__link" href="add-employee.html"><span class="sidebar__icon">&#10133;</span><span class="sidebar__label">Add Employee</span></a>
+      <a class="sidebar__link" href="attendance.html"><span class="sidebar__icon">&#128337;</span><span class="sidebar__label">Attendance</span></a>
+      <a class="sidebar__link" href="leave.html"><span class="sidebar__icon">&#128197;</span><span class="sidebar__label">Leave Management</span></a>
+      <p class="sidebar__section-label">Finance</p>
+      <a class="sidebar__link is-active" href="payroll.html"><span class="sidebar__icon">&#128176;</span><span class="sidebar__label">Payroll</span></a>
+      <a class="sidebar__link" href="reports.html"><span class="sidebar__icon">&#128202;</span><span class="sidebar__label">Reports</span></a>
+      <p class="sidebar__section-label">System</p>
+      <a class="sidebar__link" href="settings.html"><span class="sidebar__icon">&#9881;</span><span class="sidebar__label">Settings</span></a>
+    </nav>
+    <div class="sidebar__foot">Nimbus HR &middot; Phase 1 Prototype</div>
+  </aside>
+
+  <div class="main">
+    <header class="topbar">
+      <div class="topbar__title">Payroll</div>
+      <div class="search-box">
+        <span class="search-box__icon">&#128269;</span>
+        <input type="text" placeholder="Search employees, requests, records...">
+      </div>
+      <div class="topbar__right">
+        <button class="icon-btn" aria-label="Notifications">&#128276;<span class="icon-btn__dot"></span></button>
+        <div class="profile">
+          <div class="profile__avatar">AD</div>
+          <div class="profile__info">
+            <strong>Admin User</strong>
+            <span>HR Administrator</span>
+          </div>
+          <a href="login.html" class="btn btn-ghost btn-sm" style="margin-left:6px;">Logout</a>
+        </div>
+      </div>
+    </header>
+
+    <main class="content">
+      <div class="container">
+
+        <div class="page-header">
+          <div>
+            <h1 class="page-title">Payroll</h1>
+            <p class="page-subtitle">Salary records for September 2026</p>
+          </div>
+          <button class="btn btn-primary">Run Payroll</button>
+        </div>
+
+        <div class="stat-grid">
+          <div class="stat-card" style="--stat-accent:#2A4BD9">
+            <div class="stat-card__top"><span class="stat-card__label">Total Payroll</span><span class="stat-card__icon">&#8377;</span></div>
+            <div class="stat-card__value">&#8377;42.8 Lakh</div>
+            <div class="stat-card__meta">For September 2026</div>
+          </div>
+          <div class="stat-card" style="--stat-accent:#157F3C">
+            <div class="stat-card__top"><span class="stat-card__label">Employees Paid</span><span class="stat-card__icon">&#9989;</span></div>
+            <div class="stat-card__value">1,206</div>
+            <div class="stat-card__meta">Out of 1,248</div>
+          </div>
+          <div class="stat-card" style="--stat-accent:#A5670C">
+            <div class="stat-card__top"><span class="stat-card__label">Pending</span><span class="stat-card__icon">&#8987;</span></div>
+            <div class="stat-card__value">42</div>
+            <div class="stat-card__meta">Awaiting processing</div>
+          </div>
+          <div class="stat-card" style="--stat-accent:#6B7080">
+            <div class="stat-card__top"><span class="stat-card__label">Average Salary</span><span class="stat-card__icon">&#128202;</span></div>
+            <div class="stat-card__value">&#8377;52,400</div>
+            <div class="stat-card__meta">Per employee / month</div>
+          </div>
+        </div>
+
+        <div class="table-toolbar">
+          <div class="search-box">
+            <span class="search-box__icon">&#128269;</span>
+            <input type="text" placeholder="Search by employee ID or name...">
+          </div>
+          <button class="btn btn-secondary">Export Payslips</button>
+        </div>
+
+        <div class="table-container">
+          <div class="table-scroll">
+            <table class="data-table">
+              <thead>
+                <tr>
+                  <th>Employee ID</th>
+                  <th>Employee</th>
+                  <th>Department</th>
+                  <th>Basic Salary</th>
+                  <th>Allowances</th>
+                  <th>Deductions</th>
+                  <th>Net Salary</th>
+                  <th>Payment Status</th>
+                </tr>
+              </thead>
+              <tbody>
+                <tr>
+                  <td>EMP001</td>
+                  <td><div class="cell-person"><span class="cell-person__avatar">AS</span><span class="cell-person__name">Aarav Sharma</span></div></td>
+                  <td>Engineering</td>
+                  <td>&#8377;60,000</td>
+                  <td>&#8377;8,000</td>
+                  <td>&#8377;5,000</td>
+                  <td>&#8377;63,000</td>
+                  <td><span class="status-badge status-badge--success">Paid</span></td>
+                </tr>
+                <tr>
+                  <td>EMP002</td>
+                  <td><div class="cell-person"><span class="cell-person__avatar">AS</span><span class="cell-person__name">Ananya Singh</span></div></td>
+                  <td>Human Resources</td>
+                  <td>&#8377;45,000</td>
+                  <td>&#8377;6,000</td>
+                  <td>&#8377;3,000</td>
+                  <td>&#8377;48,000</td>
+                  <td><span class="status-badge status-badge--success">Paid</span></td>
+                </tr>
+                <tr>
+                  <td>EMP003</td>
+                  <td><div class="cell-person"><span class="cell-person__avatar">RV</span><span class="cell-person__name">Rahul Verma</span></div></td>
+                  <td>Finance</td>
+                  <td>&#8377;50,000</td>
+                  <td>&#8377;6,500</td>
+                  <td>&#8377;3,800</td>
+                  <td>&#8377;52,700</td>
+                  <td><span class="status-badge status-badge--success">Paid</span></td>
+                </tr>
+                <tr>
+                  <td>EMP004</td>
+                  <td><div class="cell-person"><span class="cell-person__avatar">PG</span><span class="cell-person__name">Priya Gupta</span></div></td>
+                  <td>Marketing</td>
+                  <td>&#8377;42,000</td>
+                  <td>&#8377;5,000</td>
+                  <td>&#8377;3,200</td>
+                  <td>&#8377;43,800</td>
+                  <td><span class="status-badge status-badge--warning">Pending</span></td>
+                </tr>
+                <tr>
+                  <td>EMP005</td>
+                  <td><div class="cell-person"><span class="cell-person__avatar">MN</span><span class="cell-person__name">Meera Nair</span></div></td>
+                  <td>Engineering</td>
+                  <td>&#8377;55,000</td>
+                  <td>&#8377;7,000</td>
+                  <td>&#8377;4,300</td>
+                  <td>&#8377;57,700</td>
+                  <td><span class="status-badge status-badge--success">Paid</span></td>
+                </tr>
+                <tr>
+                  <td>EMP006</td>
+                  <td><div class="cell-person"><span class="cell-person__avatar">VR</span><span class="cell-person__name">Vikram Rao</span></div></td>
+                  <td>Operations</td>
+                  <td>&#8377;68,000</td>
+                  <td>&#8377;9,000</td>
+                  <td>&#8377;5,600</td>
+                  <td>&#8377;71,400</td>
+                  <td><span class="status-badge status-badge--success">Paid</span></td>
+                </tr>
+                <tr>
+                  <td>EMP007</td>
+                  <td><div class="cell-person"><span class="cell-person__avatar">SK</span><span class="cell-person__name">Sanya Kapoor</span></div></td>
+                  <td>Finance</td>
+                  <td>&#8377;48,000</td>
+                  <td>&#8377;6,000</td>
+                  <td>&#8377;3,500</td>
+                  <td>&#8377;50,500</td>
+                  <td><span class="status-badge status-badge--warning">Pending</span></td>
+                </tr>
+                <tr>
+                  <td>EMP008</td>
+                  <td><div class="cell-person"><span class="cell-person__avatar">KM</span><span class="cell-person__name">Karan Mehta</span></div></td>
+                  <td>Human Resources</td>
+                  <td>&#8377;52,000</td>
+                  <td>&#8377;6,800</td>
+                  <td>&#8377;4,100</td>
+                  <td>&#8377;54,700</td>
+                  <td><span class="status-badge status-badge--success">Paid</span></td>
+                </tr>
+              </tbody>
+            </table>
+          </div>
+        </div>
+
+      </div>
+    </main>
+  </div>
+</div>
+<script src="js/app.js"></script>
+</body>
+</html>
